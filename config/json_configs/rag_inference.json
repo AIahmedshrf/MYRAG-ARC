@@ -4,7 +4,7 @@
         "type": "llm_query_rewriter",
         "chat_llm_config": {
             "type": "openai_chat",
-            "model_name": "gpt-4o-mini",
+            "model_name": "${LLM_MODEL_NAME}",
             "openai_api_key": "${OPENAI_API_KEY}",
             "openai_base_url": "${OPENAI_BASE_URL}"
         }
@@ -60,7 +60,9 @@
                 },
                 "llm_config": {
                     "type": "openai_chat",
-                    "model_name": "gpt-4o-mini",
+                    "model_name": "${LLM_MODEL_NAME}",
+                    "openai_api_key": "${OPENAI_API_KEY}",
+                    "openai_base_url": "${OPENAI_BASE_URL}",
                     "temperature": 0.0
                 },
                 "fact_retrieval_top_k": 10,
@@ -90,6 +92,7 @@
     },
     "llm_config": {
         "type": "openai_chat",
+        "model_name": "${LLM_MODEL_NAME}",
         "openai_api_key": "${OPENAI_API_KEY}",
         "openai_base_url": "${OPENAI_BASE_URL}"
     }
